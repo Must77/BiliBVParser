@@ -1,0 +1,2 @@
+# BiliBVParser
+一个用于一键提取URL中BV号的Chrome插件
